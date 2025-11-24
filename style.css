@@ -1,0 +1,375 @@
+:root{
+   --first-color: rgb(248 250 252 );
+   --second-color: rgb(#fff);
+   --third-color: rgb(31 41 55);
+   --third-color: rgb(34 197 94);
+   --color: rgb(#cdced2);
+   --new-color: rgb(82 82 82);
+
+};
+
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+background-color: var(--first-color);
+
+}
+
+/* HEADER */
+
+header{
+height: 70px;
+background-color: var(--first-color);
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 2px 20px;
+}
+
+header .logo{
+    width: 25%;
+    height: 50px;
+    background-color: var(--first-color);
+    display: flex;
+    align-items: center;
+}
+
+header .logo img{
+    width: 150px;
+    height: 30px;
+}
+header nav{
+    width: 40%;
+    height: 100%S;
+    background-color: var(--first-color);
+}
+header nav ul{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+header nav ul li {
+    list-style: none;
+}
+header nav ul li a{
+    text-decoration: none;
+    color:black;
+}
+
+header .btn{
+    width: 25%;
+    height: 100%;
+    background-color: var(--first-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+header .btn button{
+    width: 80px;
+    height: 30px;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+}
+
+header .btn  #color{
+    background-color: var(--third-color);
+}
+
+/* 1st-SECTION */
+
+.sec-1{
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    background-color: var(--second-color);
+    padding: 0%;
+}
+
+.sec-1 .item1{
+    width: 50%;
+    height: 600px;
+    background-color: var(--second-color);
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 90px;
+
+}
+
+.sec-1 .item1 h1 {
+    font-size: 3.5rem;
+    font-weight: 650;
+    color: var(--new-color);
+}
+
+.sec-1 .item1 h2 {
+    font-size: 3.5rem;
+    font-weight: 650;
+    color: var(--third-color);
+    /* padding-left: 40px; */
+
+}
+
+.sec-1 .item1 button{
+    width: 95px;
+    height: 40px;
+    background-color: var(--third-color);
+    outline: none;
+    border: none;
+    border-radius: 5px;
+}
+
+.sec-1 .item2{
+    width: 50%;
+    height: 600px;
+    background-color: var(--second-color);
+    padding: 30px 30px;
+}
+
+.sec-1 .item2 img{
+    
+    width: 100%;
+    height: 100%;
+}
+ 
+/* <!-- 2nd-SECTION --> */
+
+.sec-2{
+    height: 300px;
+    background-color:var(--second-color);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    line-height: 30px;
+
+}
+
+.sec-2 .main-container-1{
+    height: 250px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: var(--second-color);
+    flex-direction: column;
+    text-align: center;
+}
+
+.sec-2 .main-container-1 h1{
+    font-weight: 600;
+}
+
+.sec-2 .main-container-1 h1 p{
+    color: var(--color);
+}
+
+.sec-2 .main-container-2{
+    height: 100px;
+    width: 100%;
+    background-color:var(--second-color);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0px 10px;
+}
+
+.sec-2 .main-container-2 img{
+height: 50px;
+width: 50px;
+}
+
+/* <!-- 3rd-SECTION --> */
+
+.sec-3{
+    /* background-color: black; */
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.sec-3 .main-container-1{
+    height: 600px;
+    /* background-color: aqua; */
+}
+
+.sec-3 .main-container-1 .container1{
+    /* background-color: aquamarine; */
+
+}
+
+.sec-3 .main-container-1 .container2{
+    /* background-color: azure; */
+}
+
+.sec-3 .main-container-1 .container2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.sec-3 .main-container-1 .container2 .card{
+    width: 20%;
+    height: 300px;
+    /* background-color: blueviolet; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--new-color);
+    outline: none;
+    border: none;
+}
+
+.sec-3 .main-container-1 .container2 .card img{
+    width: 70px;
+    height: 70px;
+}
+
+.sec-3 .main-container-1 .container2 .card h2{
+    font-weight: 600;
+}
+
+/* <!-- 4th-SECTION --> */
+
+.sec-4{
+    height: 400px;
+    /* background-color: black; */
+
+}
+
+.sec-4 .main-container-1{
+    /* background-color: aquamarine; */
+    height: 400px;
+    display: flex;
+}
+
+.sec-4 .main-container-1 .item1{
+    width: 40%;
+    align-self: center;
+
+}
+
+.sec-4 .main-container-1 .item2{
+    width: 60%;
+    align-self: center;
+}
+
+.sec-4 .main-container-1 .item2 h1{
+    font-weight: 600;
+    color: var(--new-color);
+}
+
+.sec-4 .main-container-1 .item2 p{
+    color: var(--new-color);
+}
+
+.sec-4 .main-container-1 .item2 button{
+    width: 120px;
+    height: 36px;
+    background-color: var(--third-color);
+    border-radius: 5px;
+    outline: none;
+    border: none;
+}
+
+/* <!-- 5th-SECTION --> */
+
+.sec-5{
+    background-color: var(--color);
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec-5 .main-container-1{
+    background-color: var(--color);
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    /* background-color: aliceblue; */
+}
+
+.sec-5 .main-container-1 .container1{
+background-color: var(--color);
+width: 50%;
+/* background-color: aqua; */
+align-self: center;
+}
+
+.sec-5 .main-container-1 .container1 h1{
+    font-weight: 700;
+    color: var(--new-color);
+}
+
+.sec-5 .main-container-1 .container1 h2{
+    font-weight: 700;
+    color: var(--third-color);
+}
+
+.sec-5 .main-container-1 .container2{
+    width: 50%;
+    background-color: var(--color);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    line-height: 10px;
+    align-self: center;
+}
+
+.sec-5 .main-container-1 .container2 .item1{
+    width: 50%;
+    height: 100px;
+    background-color: var(--color);
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.sec-5 .main-container-1 .container2 .item2{
+    width: 50%;
+    height: 100px;
+    background-color: var(--color);
+    display: flex;
+    justify-content: space-evenly;
+
+    
+}
+
+
+.sec-5 .main-container-1 .container2 .item3{
+    width: 50%;
+    height: 100px;
+    background-color: var(--color);
+    display: flex;
+    justify-content: space-evenly;
+
+
+}
+
+.sec-5 .main-container-1 .container2 .item4{
+    width: 50%;
+    height: 100px;
+    background-color: var(--color);
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.sec-5 .main-container-1 .container2 h1{
+    font-weight: 600;
+    color: var(--new-color);
+    font-size: 30px;
+}
+
